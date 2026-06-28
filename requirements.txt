@@ -1,0 +1,6 @@
+streamlit
+openai
+mysql-connector-python
+python-dotenv
+pandas
+sqlparse
